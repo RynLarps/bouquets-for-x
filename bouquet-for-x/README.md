@@ -1,35 +1,30 @@
-# vscode-projects
+# bouquets for x
 
-ok so. its late and im tired but heres the plan before i forget
+ok so i made this at like midnight. its a bouquet of flowers that grows in your terminal 💐
 
-## the goal
+one red rose grows first, then a bunch more flowers pop up around it, then it wraps itself in paper and a ribbon and just spins there. theres stars and sparkles and little :3 :D :] :> faces floating around bc why not
 
-make a text animation in the terminal. like the apple one and the heart one on my portfolio (rynthologist.netlify.app) but this time its a **bouquet of flowers** 💐
+made for xueyin ♡
 
-basically:
-- flowers made out of ascii / text characters
-- they grow or bloom in one by one, like stems first then the petals pop open
-- maybe a little ribbon at the bottom tying it together
-- some color if the terminal lets me (pink, red, yellow, green stems obv)
-- loops or just stays there looking nice at the end idk yet
+## what it does
+
+- one rose grows from a stem and blooms
+- roses, daisies and baby's breath sprout around it ring by ring
+- leaves, wrapping paper and a ribbon bow show up
+- the whole thing slowly rotates (its 3d btw, made of ascii)
+- stars twinkle in the back, sparkles and faces float around
+- types out "for xueyin ♡" at the end
+
+## how to run
+
+you just need python 3, nothing to install
+
+    python3 bouquet.py
+
+make the terminal big first (or zoom out with cmd -) or the flowers get squished. ctrl + c to quit
 
 ## why
 
-bc the apple and heart ones were fun and i want one more. also flowers are cute. thats it thats the reason
-
-## todo (when im not dead)
-
-- [ ] draw the bouquet in plain text first, see if it even looks like flowers
-- [ ] figure out the frames for the blooming part
-- [ ] make it actually animate in the terminal
-- [ ] add colors
-- [ ] tweak the timing so its not too fast or too slow
-- [ ] maybe put it on the portfolio as a command like `apple`
-
-## how to open
-
-File > Open Folder in vs code, or:
-
-    code ~/Documents/vscode-projects
+i did an apple one and a heart one on my portfolio (rynthologist.netlify.app) and wanted one more. also flowers are cute. thats it thats the reason
 
 ok goodnight 😴
