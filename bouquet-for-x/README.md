@@ -25,6 +25,8 @@ make the terminal big first (or zoom out with cmd -) or the flowers get squished
 
 ## why
 
-i did an apple one and a heart one on my portfolio (rynthologist.netlify.app) and wanted one more. also flowers are cute. thats it thats the reason
+bc xueyin. thats literally it
+
+also yk, wanted a cool project to flex to her. real flowers die, these ones just keep spinning forever
 
 ok goodnight 😴
